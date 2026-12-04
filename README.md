@@ -290,6 +290,7 @@ To keep this list useful and trustworthy:
 
 - <img src="https://www.google.com/s2/favicons?domain=clay.com&sz=16" width="16" height="16" /> [Clay](https://www.clay.com/) — AI lead research and enrichment from 75+ data sources. Builds detailed prospect profiles automatically. The outbound engine for solo SaaS.
 - <img src="https://www.google.com/s2/favicons?domain=instantly.ai&sz=16" width="16" height="16" /> [Instantly](https://instantly.ai/) — AI cold email at scale. Unlimited accounts, built-in warm-up, AI-written personalized sequences. The solo founder's outbound sales machine.
+- <img src="https://www.google.com/s2/favicons?domain=mimikflow.com&sz=16" width="16" height="16" /> [MimikFlow](https://mimikflow.com/) — AI SDR for solo founders doing B2B sales: finds hot leads (buying signals, post engagers, profile visitors), follows up on LinkedIn, email and WhatsApp, and an AI setter books the meetings, so one person can run outbound without an SDR team.
 
 ---
 
