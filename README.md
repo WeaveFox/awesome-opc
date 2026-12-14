@@ -275,6 +275,7 @@ To keep this list useful and trustworthy:
 - <img src="https://www.google.com/s2/favicons?domain=otter.ai&sz=16" width="16" height="16" /> [Otter.ai](https://otter.ai/) — Meeting transcription and summary. Integrates with Zoom, Meet, and Teams. Auto-generates action items and follow-ups.
 - <img src="https://www.google.com/s2/favicons?domain=pika.art&sz=16" width="16" height="16" /> [Pika](https://pika.art/) — Creative AI video with unique 'Pikaffects' — physics-based animations like melting, crushing, inflating. Perfect for scroll-stopping social hooks.
 - <img src="https://www.google.com/s2/favicons?domain=runwayml.com&sz=16" width="16" height="16" /> [Runway](https://runwayml.com/) — Cinematic-quality AI video generation with advanced creative controls. Text-to-video, image-to-video, and AI editing for professional content.
+- <img src="https://www.google.com/s2/favicons?domain=vidmoat.com&sz=16" width="16" height="16" /> [Vidmoat](https://vidmoat.com/) — Hosted web video editor for solo creators: describe an edit in plain English, then review and adjust it on a multi-track timeline. Free plan; paid plans from $19/month (2026).
 
 ### SEO & GEO
 
