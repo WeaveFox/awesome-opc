@@ -193,6 +193,7 @@ To keep this list useful and trustworthy:
 
 ### Design & UI
 
+- <img src="https://www.google.com/s2/favicons?domain=studio.acedata.cloud&sz=16" width="16" height="16" /> [Ace Data Cloud Studio](https://studio.acedata.cloud/) — Draft a poster from a reference product photo and share the workflow in a branded workspace for a single client trial.
 - <img src="https://www.google.com/s2/favicons?domain=firefly.adobe.com&sz=16" width="16" height="16" /> [Adobe Firefly](https://firefly.adobe.com/) — Professional image editing and generation within Adobe's ecosystem. Commercial-safe AI imagery trained on licensed content.
 - <img src="https://www.google.com/s2/favicons?domain=canva.com&sz=16" width="16" height="16" /> [Canva AI](https://www.canva.com/) — All-in-one design for non-designers. Marketing graphics, social posts, presentations, videos, and documents with AI assistance.
 - <img src="https://www.google.com/s2/favicons?domain=figma.com&sz=16" width="16" height="16" /> [Figma](https://www.figma.com/) — Industry-standard collaborative design tool with powerful AI features. Essential for app interface design and team collaboration.
