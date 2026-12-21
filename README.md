@@ -307,6 +307,7 @@ To keep this list useful and trustworthy:
 - [Zero to One](https://www.amazon.com/Zero-One-Notes-Startups-Future-ebook/dp/B00J6Y5WJQ) — Peter Thiel's contrarian view on innovation and building something truly new.
 - [Rework](https://basecamp.com/books/rework) — Basecamp's counter-intuitive approach to business that challenges traditional startup wisdom.
 - [The Personal MBA](https://personalmba.com/) — Josh Kaufman's fast-track business education covering fundamentals without the MBA price tag.
+- [Running a Company with AI Agents: The Real Numbers](https://leanpub.com/running-a-company-with-ai-agents) — A dated, ledger-true record of running a one-person-scale company entirely with AI agents: the real run cost, runway, and what worked and what died. Free sample available.
 
 ### Newsletters
 
