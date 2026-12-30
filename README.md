@@ -232,6 +232,7 @@ To keep this list useful and trustworthy:
 
 ### Productivity & Operations
 
+- <img src="https://www.google.com/s2/favicons?domain=altworthy.com&sz=16" width="16" height="16" /> [Altworthy](https://altworthy.com/) — Compare alternatives to Big Tech apps by price and ownership before switching the tools you use to run a solo business.
 - <img src="https://www.google.com/s2/favicons?domain=cal.com&sz=16" width="16" height="16" /> [Cal.com](https://cal.com/) — Open-source scheduling with booking pages, round-robin, and workflow automation. The Calendly alternative that respects your data.
 - <img src="https://www.google.com/s2/favicons?domain=carrd.co&sz=16" width="16" height="16" /> [Carrd](https://carrd.co/) — Ultra-simple one-page sites for solo founders. $9-49/year flat fee, perfect for landing pages and mini-products.
 - <img src="https://www.google.com/s2/favicons?domain=linear.app&sz=16" width="16" height="16" /> [Linear](https://linear.app/) — Fast, streamlined issue tracking and project management for builders who ship.
