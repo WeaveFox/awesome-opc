@@ -342,6 +342,7 @@ To keep this list useful and trustworthy:
 - [Marketing for Developers](https://devmarketing.xyz/) — Justin Jackson's guide for technical founders on finding customers and growing revenue.
 - [Y Combinator Startup School](https://startupschool.org/) — Free online course from YC on how to start a startup.
 - [FreeCodeCamp](https://freecodecamp.org/) — Free coding curriculum and full-stack development learning path.
+- [Open Business School](https://github.com/AdamAIliu/ai-business-decisions) — Free business course in English and Chinese with 36 fictional cases, 9 editable Excel workbooks, and an offline reader.
 
 ### Reports
 
