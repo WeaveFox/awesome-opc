@@ -177,6 +177,7 @@ To keep this list useful and trustworthy:
 - <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16" /> [Claude Code](https://claude.com/claude-code) — Anthropic's terminal agent for complex engineering. Large refactors, architectural decisions, and debugging. The senior engineer in your terminal. (Product Hunt #1 2024)
 - <img src="https://www.google.com/s2/favicons?domain=cursor.sh&sz=16" width="16" height="16" /> [Cursor](https://cursor.sh/) — AI-first code editor with deep codebase understanding. Tab prediction goes beyond autocomplete — predicts next cursor position and code diffs. (Product Hunt Product of the Year 2024)
 - <img src="https://www.google.com/s2/favicons?domain=digitalocean.com&sz=16" width="16" height="16" /> [DigitalOcean](https://digitalocean.com/) — Simple cloud computing with $6/month starter VPS, good docs, and developer-friendly APIs.
+- <img src="https://www.google.com/s2/favicons?domain=dockhold.eu&sz=16" width="16" height="16" /> [Dockhold](https://dockhold.eu/?ref=forum-github) — Deploy apps directly from ChatGPT, Claude, or a local folder.
 - <img src="https://www.google.com/s2/favicons?domain=github.com&sz=16" width="16" height="16" /> [GitHub Copilot](https://github.com/features/copilot) — Inline code completion that integrates with all major editors. The most widely adopted AI coding tool in the world.
 - <img src="https://www.google.com/s2/favicons?domain=hetzner.com&sz=16" width="16" height="16" /> [Hetzner](https://hetzner.com/) — Budget-friendly German cloud provider. VPS starting at €4.5/month with excellent price-to-performance.
 - <img src="https://www.google.com/s2/favicons?domain=lovable.dev&sz=16" width="16" height="16" /> [Lovable](https://lovable.dev/) — Most beginner-friendly full-stack AI app builder. Generates clean React + Supabase apps from natural language prompts.
@@ -198,6 +199,7 @@ To keep this list useful and trustworthy:
 - <img src="https://www.google.com/s2/favicons?domain=figma.com&sz=16" width="16" height="16" /> [Figma](https://www.figma.com/) — Industry-standard collaborative design tool with powerful AI features. Essential for app interface design and team collaboration.
 - <img src="https://www.google.com/s2/favicons?domain=framer.com&sz=16" width="16" height="16" /> [Framer](https://www.framer.com/) — Build and publish stunning websites visually, no code required.
 - <img src="https://www.google.com/s2/favicons?domain=stitch.withgoogle.com&sz=16" width="16" height="16" /> [Google Stitch](https://stitch.withgoogle.com/) — AI-powered UI design tool by Google that generates mobile and web UIs from text or image prompts.
+- <img src="https://www.google.com/s2/favicons?domain=kite.new&sz=16" width="16" height="16" /> [Kite](https://kite.new/) — Design tool where your AI agents (Claude, ChatGPT, Cursor, Codex) draw editable layers in the same file you edit, so one person can design and hand off UI as HTML, React or Tailwind.
 - <img src="https://www.google.com/s2/favicons?domain=lovart.ai&sz=16" width="16" height="16" /> [Lovart](https://www.lovart.ai/) — World's first AI Design Agent. Collaborative canvas for branding and marketing — upload references, sketch concepts, edit layers.
 - <img src="https://www.google.com/s2/favicons?domain=midjourney.com&sz=16" width="16" height="16" /> [Midjourney](https://www.midjourney.com/) — Industry-leading AI image generation. Unmatched aesthetic quality for product mockups, marketing visuals, illustrations, and brand imagery.
 - <img src="https://www.google.com/s2/favicons?domain=ui.shadcn.com&sz=16" width="16" height="16" /> [Shadcn/ui](https://ui.shadcn.com/) — Beautiful, copy-paste React components built on Radix UI and Tailwind CSS.
@@ -207,12 +209,15 @@ To keep this list useful and trustworthy:
 - <img src="https://www.google.com/s2/favicons?domain=beehiiv.com&sz=16" width="16" height="16" /> [Beehiiv](https://www.beehiiv.com/) — Newsletter platform built for growth. 0% revenue share, built-in referral system, ad network, and AI website builder. Native MCP integration for Claude.
 - <img src="https://www.google.com/s2/favicons?domain=buffer.com&sz=16" width="16" height="16" /> [Buffer](https://buffer.com/) — Social media scheduling and analytics with AI caption suggestions. Manage all platforms from one dashboard.
 - <img src="https://www.google.com/s2/favicons?domain=codetrendy.com&sz=16" width="16" height="16" /> [CodeTrendy](https://codetrendy.com/) — Directory where solo builders list and discover new startups, dev tools and online products. Free listing with a badge and a 30+ day review wait; paid listings start at $21.
+- <img src="https://www.google.com/s2/favicons?domain=sofia-post.com&sz=16" width="16" height="16" /> [Sofia](https://www.sofia-post.com/en) — Solo shop owners can draft captions from photos and schedule posts in WhatsApp.
 - <img src="https://www.google.com/s2/favicons?domain=kamplyapp.com&sz=16" width="16" height="16" /> [Kamply](https://kamplyapp.com/) — Paid Mac app whose marketing crew makes a solo founder's social posts, carousels, video reels, ads and decks in the company's own branding, on the founder's Claude Code or Codex plan.
 - <img src="https://www.google.com/s2/favicons?domain=plausible.io&sz=16" width="16" height="16" /> [Plausible](https://plausible.io/) — Privacy-friendly, lightweight web analytics. No cookie banners needed.
 - <img src="https://www.google.com/s2/favicons?domain=posthog.com&sz=16" width="16" height="16" /> [PostHog](https://posthog.com/) — Full-featured product analytics. Session recording, feature flags, A/B testing, and self-hosted option. Free tier up to 1M events/month.
 - <img src="https://www.google.com/s2/favicons?domain=sitepatent.com&sz=16" width="16" height="16" /> [SitePatent](https://sitepatent.com/) — Launch directory where a solo founder can list a new product for free, get a reviewed listing page with a link back, and let AI assistants search it through a no-key MCP server.
 - <img src="https://www.google.com/s2/favicons?domain=soloadlab.com&sz=16" width="16" height="16" /> [Solo Ad Lab](https://soloadlab.com/) — Step-by-step playbooks for making AI ads, UGC, and launch videos, each based on a workflow a creator shared in public.
+- <img src="https://www.google.com/s2/favicons?domain=spokesx.com&sz=16" width="16" height="16" /> [SpokesX](https://www.spokesx.com/) — Web workspace for solo founders to store brand assets and reusable AI spokesperson actors, generate short-form marketing videos from scripts or prompts, review captions, and download MP4s (paid plans from $49/month in 2026; free browser video planners at `/tools`).
 - <img src="https://www.google.com/s2/favicons?domain=umami.is&sz=16" width="16" height="16" /> [Umami](https://umami.is/) — Open-source web analytics. Simple, privacy-focused, and self-hostable for free.
+- <img src="https://www.google.com/s2/favicons?domain=wavegrain.com&sz=16" width="16" height="16" /> [Wavegrain](https://wavegrain.com/) - Makes curated TikTok slideshows and Instagram carousels for a brand, then schedules and posts them, so one person can keep TikTok and Instagram posting going.
 - <img src="https://www.google.com/s2/favicons?domain=x.com&sz=16" width="16" height="16" /> [X](https://x.com/) — The go-to platform for building in public and growing an audience as a solo founder.
 
 ### Finance & Accounting
@@ -233,6 +238,7 @@ To keep this list useful and trustworthy:
 
 ### Productivity & Operations
 
+- <img src="https://www.google.com/s2/favicons?domain=altworthy.com&sz=16" width="16" height="16" /> [Altworthy](https://altworthy.com/) — Compare alternatives to Big Tech apps by price and ownership before switching the tools you use to run a solo business.
 - <img src="https://www.google.com/s2/favicons?domain=cal.com&sz=16" width="16" height="16" /> [Cal.com](https://cal.com/) — Open-source scheduling with booking pages, round-robin, and workflow automation. The Calendly alternative that respects your data.
 - <img src="https://www.google.com/s2/favicons?domain=carrd.co&sz=16" width="16" height="16" /> [Carrd](https://carrd.co/) — Ultra-simple one-page sites for solo founders. $9-49/year flat fee, perfect for landing pages and mini-products.
 - <img src="https://www.google.com/s2/favicons?domain=linear.app&sz=16" width="16" height="16" /> [Linear](https://linear.app/) — Fast, streamlined issue tracking and project management for builders who ship.
@@ -270,12 +276,15 @@ To keep this list useful and trustworthy:
 
 - <img src="https://www.google.com/s2/favicons?domain=descript.com&sz=16" width="16" height="16" /> [Descript](https://www.descript.com/) — Edit video and podcasts like editing a document. AI transcription, filler-word removal, eye contact correction, and overdub voice cloning.
 - <img src="https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=16" width="16" height="16" /> [ElevenLabs](https://elevenlabs.io/) — Industry-leading AI voice platform. Voice cloning from seconds of audio, 70+ languages, near-indistinguishable from real speech. The standard for AI voice.
+- <img src="https://www.google.com/s2/favicons?domain=getyoutubetranscript.com&sz=16" width="16" height="16" /> [GetYouTubeTranscript](https://getyoutubetranscript.com/) — Turns YouTube videos into transcripts, so a solo creator can reuse them as blog posts, show notes and social posts.
 - <img src="https://www.google.com/s2/favicons?domain=heygen.com&sz=16" width="16" height="16" /> [HeyGen](https://www.heygen.com/) — AI avatar video generation. Create talking-head videos with realistic digital humans. Supports 40+ languages for global content.
+- <img src="https://www.google.com/s2/favicons?domain=imagera.ai&sz=16" width="16" height="16" /> [Imagera](https://imagera.ai/) — AI studio for images, video, voice and music. Character IDs keep the same face or product across shots, and AI Smart Director turns one prompt into an edited multi-shot video with music and voice-over. Paid credit plans.
 - <img src="https://www.google.com/s2/favicons?domain=kuaishou.com&sz=16" width="16" height="16" /> [Kling AI](https://klingai.com/) — By Kuaishou. Generates up to 2 minutes of video — 5× longer than competitors. Native audio generation. Best value for product walkthroughs and social content.
 - <img src="https://www.google.com/s2/favicons?domain=notebooklm.google&sz=16" width="16" height="16" /> [NotebookLM](https://notebooklm.google.com/) — Upload documents, get an AI podcast discussing them. Turns research papers, notes, and articles into conversational audio summaries.
 - <img src="https://www.google.com/s2/favicons?domain=otter.ai&sz=16" width="16" height="16" /> [Otter.ai](https://otter.ai/) — Meeting transcription and summary. Integrates with Zoom, Meet, and Teams. Auto-generates action items and follow-ups.
 - <img src="https://www.google.com/s2/favicons?domain=pika.art&sz=16" width="16" height="16" /> [Pika](https://pika.art/) — Creative AI video with unique 'Pikaffects' — physics-based animations like melting, crushing, inflating. Perfect for scroll-stopping social hooks.
 - <img src="https://www.google.com/s2/favicons?domain=runwayml.com&sz=16" width="16" height="16" /> [Runway](https://runwayml.com/) — Cinematic-quality AI video generation with advanced creative controls. Text-to-video, image-to-video, and AI editing for professional content.
+- <img src="https://www.google.com/s2/favicons?domain=vidmoat.com&sz=16" width="16" height="16" /> [Vidmoat](https://vidmoat.com/) — Hosted web video editor for solo creators: describe an edit in plain English, then review and adjust it on a multi-track timeline. Free plan; paid plans from $19/month (2026).
 
 ### SEO & GEO
 
@@ -291,6 +300,7 @@ To keep this list useful and trustworthy:
 
 - <img src="https://www.google.com/s2/favicons?domain=clay.com&sz=16" width="16" height="16" /> [Clay](https://www.clay.com/) — AI lead research and enrichment from 75+ data sources. Builds detailed prospect profiles automatically. The outbound engine for solo SaaS.
 - <img src="https://www.google.com/s2/favicons?domain=instantly.ai&sz=16" width="16" height="16" /> [Instantly](https://instantly.ai/) — AI cold email at scale. Unlimited accounts, built-in warm-up, AI-written personalized sequences. The solo founder's outbound sales machine.
+- <img src="https://www.google.com/s2/favicons?domain=traxy.ai&sz=16" width="16" height="16" /> [traxy](https://traxy.ai/) - AI GTM engine for B2B teams for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns.
 
 ---
 
@@ -308,6 +318,7 @@ To keep this list useful and trustworthy:
 - [Zero to One](https://www.amazon.com/Zero-One-Notes-Startups-Future-ebook/dp/B00J6Y5WJQ) — Peter Thiel's contrarian view on innovation and building something truly new.
 - [Rework](https://basecamp.com/books/rework) — Basecamp's counter-intuitive approach to business that challenges traditional startup wisdom.
 - [The Personal MBA](https://personalmba.com/) — Josh Kaufman's fast-track business education covering fundamentals without the MBA price tag.
+- [Running a Company with AI Agents: The Real Numbers](https://leanpub.com/running-a-company-with-ai-agents) — A dated, ledger-true record of running a one-person-scale company entirely with AI agents: the real run cost, runway, and what worked and what died. Free sample available.
 
 ### Newsletters
 
@@ -343,6 +354,7 @@ To keep this list useful and trustworthy:
 - [Marketing for Developers](https://devmarketing.xyz/) — Justin Jackson's guide for technical founders on finding customers and growing revenue.
 - [Y Combinator Startup School](https://startupschool.org/) — Free online course from YC on how to start a startup.
 - [FreeCodeCamp](https://freecodecamp.org/) — Free coding curriculum and full-stack development learning path.
+- [Open Business School](https://github.com/AdamAIliu/ai-business-decisions) — Free business course in English and Chinese with 36 fictional cases, 9 editable Excel workbooks, and an offline reader.
 
 ### Reports
 
